@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Confirmation</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f7fa;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 600px;
+      background: #ffffff;
+      margin: 40px auto;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+    .header {
+      background: #4f46e5;
+      color: #fff;
+      text-align: center;
+      padding: 25px 20px;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 600;
+    }
+    .content {
+      padding: 30px 25px;
+      color: #333;
+    }
+    .content h2 {
+      margin-top: 0;
+      color: #4f46e5;
+      font-size: 20px;
+    }
+    .details {
+      background-color: #f8fafc;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 20px;
+      margin-top: 15px;
+    }
+    .details p {
+      margin: 8px 0;
+      font-size: 15px;
+    }
+    .details strong {
+      color: #111827;
+    }
+    .footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 13px;
+      color: #6b7280;
+      background: #f9fafb;
+      border-top: 1px solid #e5e7eb;
+    }
+    .btn {
+      display: inline-block;
+      background: #4f46e5;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 15px;
+      margin-top: 15px;
+    }
+    .btn:hover {
+      background: #4338ca;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Order Confirmation</h1>
+    </div>
+    <div class="content">
+      <h2>Thank you for your purchase on CodeHub!</h2>
+      <p>Hi there 👋,</p>
+      <p>We’re excited to confirm your course order. Below are your order details:</p>
+
+      <div class="details">
+        <p><strong>Course Name:</strong> <%= order.name%></p>
+        <p><strong>Course ID: </strong> #<%= order._id%></p>
+        <p><strong>Price:</strong>$ <%= order.price%></p>
+        <p><strong>Purchase Date:</strong> <%= order.date%></p>
+      </div>
+
+      <p>Start learning now and boost your skills 🚀</p>
+    </div>
+    <div class="footer">
+      © 2025 CodeHub | You received this email because you purchased a course.
+    </div>
+  </div>
+</body>
+</html>
